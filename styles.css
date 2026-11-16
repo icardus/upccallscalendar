@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 :root {
             --bg-main: #0f172a;
             --bg-card: #1e293b;
@@ -24,8 +23,13 @@
             --stage-r4-bg: rgba(245, 158, 11, 0.05);
         }
 
+        html {
+            background-color: var(--bg-main);
+        }
+
         body {
             background-color: var(--bg-main);
+            min-height: 100vh;
             color: #f1f5f9;
             font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             font-size: 0.8125rem;
@@ -192,179 +196,4 @@
             padding: 10px 16px;
             border-top: 1px solid var(--border-color);
             background-color: rgba(15, 23, 42, 0.4);
-=======
-:root {
-            --bg-main: #0f172a;
-            --bg-card: #1e293b;
-            --bg-header: #1e293b;
-            --border-color: #334155;
-            
-            /* Status Pill Colors */
-            --pill-app: #2563eb;
-            --pill-app-text: #ffffff;
-            --pill-reso: #10b981;
-            --pill-reso-text: #ffffff;
-            --pill-incor: #f59e0b;
-            --pill-incor-text: #0f172a;
-
-            /* Muted Stage Colors */
-            --stage-r1-border: #3b82f6;
-            --stage-r1-bg: rgba(59, 130, 246, 0.05);
-            --stage-r2-border: #10b981;
-            --stage-r2-bg: rgba(16, 185, 129, 0.05);
-            --stage-r3-border: #8b5cf6;
-            --stage-r3-bg: rgba(139, 92, 246, 0.05);
-            --stage-r4-border: #f59e0b;
-            --stage-r4-bg: rgba(245, 158, 11, 0.05);
-        }
-
-        body {
-            background-color: var(--bg-main);
-            color: #f1f5f9;
-            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            font-size: 0.8125rem;
-            line-height: 1.4;
-        }
-
-        .calendar-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.3);
-        }
-
-        .table-responsive {
-            overflow-x: auto;
-            position: relative;
-            max-height: 80vh;
-        }
-
-        .table-calendar {
-            border-collapse: separate;
-            border-spacing: 0;
-            width: 100%;
-            min-width: 1750px;
-            margin-bottom: 0;
-        }
-
-        .table-calendar th, 
-        .table-calendar td {
-            border-right: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
-            padding: 6px 4px;
-            text-align: center;
-            vertical-align: middle;
-            white-space: nowrap;
-            font-size: 0.78rem;
-        }
-
-        .table-calendar thead tr th {
-            position: sticky;
-            top: 0;
-            background-color: var(--bg-header);
-            color: #94a3b8;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            z-index: 10;
-        }
-
-        .table-calendar thead tr:nth-child(2) th {
-            top: 29px;
-        }
-
-        /* Sticky Left Columns for Horizontal Scroll */
-        .sticky-col-1 { position: sticky; left: 0; z-index: 5; background-color: var(--bg-card); }
-        .sticky-col-2 { position: sticky; left: 50px; z-index: 5; background-color: var(--bg-card); }
-        .sticky-col-3 { position: sticky; left: 125px; z-index: 5; background-color: var(--bg-card); border-right: 2px solid var(--border-color) !important; }
-
-        thead .sticky-col-1, thead .sticky-col-2, thead .sticky-col-3 { z-index: 15 !important; background-color: var(--bg-header) !important; }
-
-        .col-stage { width: 50px; min-width: 50px; font-weight: 700; font-size: 0.85rem; }
-        .col-region { width: 75px; min-width: 75px; font-weight: 600; font-size: 0.75rem; padding: 0 !important; }
-        .col-call { width: 230px; min-width: 230px; text-align: left !important; padding-left: 12px !important; font-weight: 500; color: #f8fafc; }
-        .col-month { width: 48px; font-size: 0.72rem; }
-
-        /* Region Cell Badges */
-        td.badge-esp { background-color: rgba(239, 68, 68, 0.25) !important; color: #fca5a5 !important; }
-        td.badge-cat { background-color: rgba(234, 179, 8, 0.25) !important; color: #fde047 !important; }
-        td.badge-upc { background-color: rgba(59, 130, 246, 0.25) !important; color: #93c5fd !important; }
-        td.badge-eu { background-color: rgba(6, 182, 212, 0.25) !important; color: #67e8f9 !important; }
-        td.badge-others { background-color: rgba(132, 204, 22, 0.25) !important; color: #bef264 !important; }
-
-        /* Stage Styling */
-        .stage-r1-row { background-color: var(--stage-r1-bg); }
-        .stage-r2-row { background-color: var(--stage-r2-bg); }
-        .stage-r3-row { background-color: var(--stage-r3-bg); }
-        .stage-r4-row { background-color: var(--stage-r4-bg); }
-
-        .stage-r1-cell { border-left: 4px solid var(--stage-r1-border) !important; color: #60a5fa; }
-        .stage-r2-cell { border-left: 4px solid var(--stage-r2-border) !important; color: #34d399; }
-        .stage-r3-cell { border-left: 4px solid var(--stage-r3-border) !important; color: #a78bfa; }
-        .stage-r4-cell { border-left: 4px solid var(--stage-r4-border) !important; color: #fbbf24; }
-
-        /* Status Bars */
-        .call-bar {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 4px;
-            padding: 2px 4px;
-            font-size: 0.7rem;
-            font-weight: 600;
-            width: 100%;
-            height: 24px;
-            box-sizing: border-box;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            white-space: nowrap;
-            transition: transform 0.15s ease, filter 0.15s ease;
-            cursor: pointer;
-        }
-
-        .call-bar:hover {
-            transform: translateY(-1px);
-            filter: brightness(1.15);
-        }
-
-        .call-bar.app { background-color: var(--pill-app); color: var(--pill-app-text); }
-        .call-bar.reso { background-color: var(--pill-reso); color: var(--pill-reso-text); }
-        .call-bar.incor { background-color: var(--pill-incor); color: var(--pill-incor-text); }
-
-        .call-bar.app-incor { background: linear-gradient(135deg, var(--pill-app) 50%, var(--pill-incor) 50%); color: #fff; }
-        .call-bar.reso-incor { background: linear-gradient(135deg, var(--pill-reso) 50%, var(--pill-incor) 50%); color: #fff; }
-        .call-bar.app-reso { background: linear-gradient(135deg, var(--pill-app) 50%, var(--pill-reso) 50%); color: #fff; }
-
-        .legend-indicator {
-            display: inline-block;
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            margin-right: 6px;
-        }
-
-        .filter-btn {
-            background-color: #334155;
-            color: #cbd5e1;
-            border: 1px solid #475569;
-            padding: 4px 12px;
-            font-size: 0.78rem;
-            border-radius: 4px;
-            transition: all 0.15s ease-in-out;
-        }
-
-        .filter-btn:hover, .filter-btn.active {
-            background-color: #0284c7;
-            color: #ffffff;
-            border-color: #0284c7;
-        }
-
-        .footer-footnote {
-            font-size: 0.75rem;
-            color: #94a3b8;
-            padding: 10px 16px;
-            border-top: 1px solid var(--border-color);
-            background-color: rgba(15, 23, 42, 0.4);
->>>>>>> d91887df6a73e2f246c99696fae8462fb3799807
         }
