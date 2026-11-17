@@ -85,23 +85,22 @@
         }
 
         /* Sticky Left Columns for Horizontal Scroll */
-        .sticky-col-1 { position: sticky; left: 0; z-index: 5; background-color: var(--bg-card); }
-        .sticky-col-2 { position: sticky; left: 50px; z-index: 5; background-color: var(--bg-card); }
-        .sticky-col-3 { position: sticky; left: 125px; z-index: 5; background-color: var(--bg-card); border-right: 2px solid var(--border-color) !important; }
+        .sticky-col-1 { position: sticky; left: 0; z-index: 20; background-color: var(--bg-card); }
+        .sticky-col-2 { position: sticky; left: 50px; z-index: 20; background-color: var(--bg-card); }
+        .sticky-col-3 { position: sticky; left: 125px; z-index: 20; background-color: var(--bg-card); border-right: 2px solid var(--border-color) !important; }
 
-        thead .sticky-col-1, thead .sticky-col-2, thead .sticky-col-3 { z-index: 15 !important; background-color: var(--bg-header) !important; }
-
+        thead .sticky-col-1, thead .sticky-col-2, thead .sticky-col-3 { z-index: 30 !important; background-color: var(--bg-header) !important; }
         .col-stage { width: 50px; min-width: 50px; font-weight: 700; font-size: 0.85rem; }
         .col-region { width: 75px; min-width: 75px; font-weight: 600; font-size: 0.75rem; padding: 0 !important; }
         .col-call { width: 230px; min-width: 230px; text-align: left !important; padding-left: 12px !important; font-weight: 500; color: #f8fafc; }
         .col-month { width: 48px; font-size: 0.72rem; }
 
         /* Region Cell Badges */
-        td.badge-esp { background-color: rgba(239, 68, 68, 0.25) !important; color: #fca5a5 !important; }
-        td.badge-cat { background-color: rgba(234, 179, 8, 0.25) !important; color: #fde047 !important; }
-        td.badge-upc { background-color: rgba(59, 130, 246, 0.25) !important; color: #93c5fd !important; }
-        td.badge-eu { background-color: rgba(6, 182, 212, 0.25) !important; color: #67e8f9 !important; }
-        td.badge-others { background-color: rgba(132, 204, 22, 0.25) !important; color: #bef264 !important; }
+        td.badge-esp { background-color: var(--bg-card) !important; background-image: linear-gradient(rgba(239, 68, 68, 0.25), rgba(239, 68, 68, 0.25)); color: #fca5a5 !important; }
+        td.badge-cat { background-color: var(--bg-card) !important; background-image: linear-gradient(rgba(234, 179, 8, 0.25), rgba(234, 179, 8, 0.25)); color: #fde047 !important; }
+        td.badge-upc { background-color: var(--bg-card) !important; background-image: linear-gradient(rgba(59, 130, 246, 0.25), rgba(59, 130, 246, 0.25)); color: #93c5fd !important; }
+        td.badge-eu { background-color: var(--bg-card) !important; background-image: linear-gradient(rgba(6, 182, 212, 0.25), rgba(6, 182, 212, 0.25)); color: #67e8f9 !important; }
+        td.badge-others { background-color: var(--bg-card) !important; background-image: linear-gradient(rgba(132, 204, 22, 0.25), rgba(132, 204, 22, 0.25)); color: #bef264 !important; }
 
         /* Stage Styling */
         .stage-r1-row { background-color: var(--stage-r1-bg); }
