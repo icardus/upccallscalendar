@@ -144,7 +144,7 @@
 
         .call-bar.app-incor { background: linear-gradient(135deg, var(--pill-app) 50%, var(--pill-incor) 50%); color: #fff; }
         .call-bar.reso-incor { background: linear-gradient(135deg, var(--pill-reso) 50%, var(--pill-incor) 50%); color: #fff; }
-        .call-bar.app-reso { background: linear-gradient(135deg, var(--pill-app) 50%, var(--pill-reso) 50%); color: #fff; }
+        .call-bar.app-reso { background: linear-gradient(135deg, var(--pill-reso) 50%, var(--pill-app) 50%); color: #fff; }
 
         .talent-hub-button {
             display: inline-flex;
