@@ -206,3 +206,43 @@
             .header h5 { font-size: 2.5rem !important; }   /* Restores display-6 on desktop */
             .header .text-secondary { font-size: 1.25rem !important; } /* Restores fs-5 on desktop */
 }
+
+        @media (max-width: 767.98px) {
+            .container-fluid {
+                padding: 0.75rem !important;
+            }
+
+            .table-calendar {
+                table-layout: fixed;
+            }
+
+            .sticky-col-2 {
+                left: 38px;
+            }
+
+            .sticky-col-3 {
+                left: 90px;
+            }
+
+            .col-stage {
+                width: 38px;
+                min-width: 38px;
+                padding-left: 1px;
+                padding-right: 1px;
+                font-size: 0.68rem;
+            }
+
+            .col-region {
+                width: 52px;
+                min-width: 52px;
+            }
+
+            .col-call {
+                width: 115px;
+                min-width: 115px;
+                max-width: 115px;
+                padding-left: 6px !important;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
