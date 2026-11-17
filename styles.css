@@ -200,3 +200,9 @@
         .nl-wrap {
             display: none;
         }
+
+        /*HEADER TEXT SIZE*/
+        @media (min-width: 992px) {
+            .header h5 { font-size: 2.5rem !important; }   /* Restores display-6 on desktop */
+            .header .text-secondary { font-size: 1.25rem !important; } /* Restores fs-5 on desktop */
+}
