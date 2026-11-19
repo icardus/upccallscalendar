@@ -10,6 +10,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+<body>
 <div class="container-fluid max-ww p-5 mt-md-1">
    <!-- Header -->
 <div class="header d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-3">
@@ -52,7 +53,6 @@
                     <option value="EU">EU</option>
                     <option value="Protocol">Internal evaluation</option>
                     <option value="Others">Others</option>
-                    
                 </select>
             </div>
 
@@ -93,319 +93,10 @@
                         <th class="col-month">SEP</th><th class="col-month">OCT</th><th class="col-month">NOV</th><th class="col-month">DES</th>
                     </tr>
                 </thead>
-                <tbody>
-
-                    <!-- ================= R1 STAGE ================= -->
-                    <tr class="stage-r1-row" data-stage="R1" data-region="ESP">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-esp sticky-col-2">ESP</td>
-                        <td class="col-call sticky-col-3">FORMACIÓ DOCTORS MINISTERI</td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Nov 2025"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Apr 2026"></span></td>
-                        <td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jun 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Oct-Nov 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jun 2027"></span></td>
-                        <td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Sep 2027"></span></td>
-                        <td></td><td></td><td></td>
+                <tbody id="calendarBody">
+                    <tr>
+                        <td colspan="29" class="text-center text-secondary py-4">Loading calendar data...</td>
                     </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="ESP">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-esp sticky-col-2">ESP</td>
-                        <td class="col-call sticky-col-3">FPU MINISTERI</td>
-                        <td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jan-Feb 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td></td>
-                        <td colspan="2"><span class="call-bar reso app-reso" data-bs-toggle="tooltip" title="Resolution and applications Oct-Nov 2026"></span></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Des 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Oct 2027"></span></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Nov 2027"></span></td>
-                        <td></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="CAT">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-cat sticky-col-2">CAT</td>
-                        <td class="col-call sticky-col-3">FI JOAN ORÓ</td>
-                        <td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jan-Feb 2026"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jul 2026"></span></td>
-                        <td></td><td></td>
-                        <td colspan="3"><span class="call-bar app-incor" data-bs-toggle="tooltip" title="Applications and Incorporation Oct-Nov-Des 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Apr 2027"></span></td>
-                        <td colspan="5"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation May-Sep 2027"></span></td>
-                        <td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="UPC">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-upc sticky-col-2">UPC</td>
-                        <td class="col-call sticky-col-3">FPU GENERAL</td>
-                        <td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Feb-Mar 2026"></span></td>
-                        <td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution May 2026"></span></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jun 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Oct-Nov 2026"></span></td>
-                        <td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Feb 2027"></span></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Mar 2027"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="UPC">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-upc sticky-col-2">UPC</td>
-                        <td class="col-call sticky-col-3">FPI GENERAL</td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Feb 2026"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jul 2026"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Des 2026"></span></td>
-                        <td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Mar 2027"></span></td>
-                        <td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="UPC">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-upc sticky-col-2">UPC</td>
-                        <td class="col-call sticky-col-3">FPI ESPECÍFICA</td>
-                        <td colspan="26"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications open throughout the year"></span></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="EU">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-eu sticky-col-2">EU</td>
-                        <td class="col-call sticky-col-3">MSCA Doctoral</td>
-                        <td colspan="26"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications open throughout the year"></span></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="Others">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-others sticky-col-2">Others</td>
-                        <td class="col-call sticky-col-3">Google PhD Fellowship *</td>
-                        <td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Apr 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Oct 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r1-row" data-stage="R1" data-region="Others">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-others sticky-col-2">Others</td>
-                        <td class="col-call sticky-col-3">Fund. Ramón Areces</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Sep-Oct 2026"></span></td>
-                        <td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Dec 2026"></span></td>
-                        <td colspan="2"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jan-Feb 2027"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                     <tr class="stage-r1-row" data-stage="R1" data-region="Others">
-                        <td class="stage-r1-cell col-stage sticky-col-1">R1</td>
-                        <td class="col-region badge-others sticky-col-2">Others</td>
-                        <td class="col-call sticky-col-3">La Caixa INPhINIT</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Nov 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution May-Jun 2027"></span></td>
-                        <td></td><td></td>
-                        <td colspan="2"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Sep-Oct 2027"></span></td>
-                        <td></td><td></td>
-                    </tr>
-
-                    <!-- ================= R2 STAGE ================= -->
-                    <tr class="stage-r2-row" data-stage="R2" data-region="ESP">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-esp sticky-col-2">ESP</td>
-                        <td class="col-call sticky-col-3">RAMÓN Y CAJAL</td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Nov-Dec 2025"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Nov 2026"></span></td>
-                        <td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jan 2027"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r2-row" data-stage="R2" data-region="ESP">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-esp sticky-col-2">ESP</td>
-                        <td class="col-call sticky-col-3">JUAN DE LA CIERVA</td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Nov-Dec 2025"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Nov 2026"></span></td>
-                        <td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jan 2027"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r2-row" data-stage="R2" data-region="CAT">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-cat sticky-col-2">CAT</td>
-                        <td class="col-call sticky-col-3">BEATRIU DE PINÓS</td>
-                        <td></td><td></td>
-                        <td colspan="3"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jan-Mar 2026"></span></td>
-                        <td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jun 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r2-row" data-stage="R2" data-region="UPC">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-upc sticky-col-2">UPC</td>
-                        <td class="col-call sticky-col-3">AXA New Generation *</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Nov 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jun 2027"></span></td>
-                        <td colspan="3"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jul-Sep 2027"></span></td>
-                        <td></td><td></td><td></td>
-                    </tr>
-                     <tr class="stage-r2-row" data-stage="R2" data-region="UPC">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-upc sticky-col-2">UPC</td>
-                        <td class="col-call sticky-col-3">Consolidación Investigadora</td>
-                         <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jul 2026"></span></td>
-                         <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r2-row" data-stage="R2" data-region="EU">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-eu sticky-col-2">EU</td>
-                        <td class="col-call sticky-col-3">ERC Starting Grant</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="3"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jul-Sep 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jul 2027"></span></td>
-                        <td></td><td></td><td></td>
-                        <td></td><td></td>
-                    </tr>
-                    <tr class="stage-r2-row" data-stage="R2" data-region="EU">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-eu sticky-col-2">EU</td>
-                        <td class="col-call sticky-col-3">MSCA Postdoc Fellowship</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="3"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jun-Aug 2026"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jan 2027"></span></td>
-                        <td></td>
-                        <td colspan="6"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Mar-Aug 2027"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r2-row" data-stage="R2" data-region="Others">
-                        <td class="stage-r2-cell col-stage sticky-col-1">R2</td>
-                        <td class="col-region badge-others sticky-col-2">Others</td>
-                        <td class="col-call sticky-col-3">La Caixa Junior Leader</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jul-Aug 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Apr 2027"></span></td>
-                        <td></td>
-                        <td colspan="6"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jun-Nov 2027"></span></td>
-                        <td></td>
-                    </tr>
-
-                    <!-- ================= R3 STAGE ================= -->
-                    <tr class="stage-r3-row" data-stage="R3" data-region="ESP">
-                        <td class="stage-r3-cell col-stage sticky-col-1">R3</td>
-                        <td class="col-region badge-esp sticky-col-2">ESP</td>
-                        <td class="col-call sticky-col-3">BEATRIZ GALINDO *</td>
-                        <td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Feb-Mar 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Oct-Nov 2026"></span></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Dec 2026"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r3-row" data-stage="R3" data-region="ESP">
-                        <td class="stage-r3-cell col-stage sticky-col-1">R3</td>
-                        <td class="col-region badge-esp sticky-col-2">ESP</td>
-                        <td class="col-call sticky-col-3">ATRAE *</td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Feb 2026"></span></td>
-                        <td></td>
-                        <td colspan="2"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Apr-May 2026"></span></td>
-                        <td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Oct 2026"></span></td>
-                        <td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Dec 2026"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r3-row" data-stage="R3" data-region="CAT">
-                        <td class="stage-r3-cell col-stage sticky-col-1">R3</td>
-                        <td class="col-region badge-cat sticky-col-2">CAT</td>
-                        <td class="col-call sticky-col-3">SERRA HÚNTER SENIOR *</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Jul 2026"></span></td>
-                        <td></td><td></td>
-                        <td colspan="2"><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Oct-Nov 2026"></span></td>
-                        <td></td>
-                        <td colspan="3"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jan-Feb-Mar 2027"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r3-row" data-stage="R3" data-region="EU">
-                        <td class="stage-r3-cell col-stage sticky-col-1">R3</td>
-                        <td class="col-region badge-eu sticky-col-2">EU</td>
-                        <td class="col-call sticky-col-3">ERC Consolidator Grant</td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Feb 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Dec 2026"></span></td>
-                        <td></td>
-                        <td colspan="3"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Feb-Apr 2027"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r3-row" data-stage="R3" data-region="Others">
-                        <td class="stage-r3-cell col-stage sticky-col-1">R3</td>
-                        <td class="col-region badge-upc sticky-col-2">Others</td>
-                        <td class="col-call sticky-col-3">AXA Chairs *</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation May 2026"></span></td>
-                        <td></td><td></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-
-                    <!-- ================= R4 STAGE ================= -->
-                    <tr class="stage-r4-row" data-stage="R4" data-region="CAT">
-                        <td class="stage-r4-cell col-stage sticky-col-1">R4</td>
-                        <td class="col-region badge-cat sticky-col-2">CAT</td>
-                        <td class="col-call sticky-col-3">ICREA</td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Nov 2025"></span></td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Mar 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jul 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Nov 2026"></span></td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar app" data-bs-toggle="tooltip" title="Applications Mar 2027"></span></td>
-                        <td></td><td></td><td></td>
-                        <td><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Jul 2027"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td>
-                    </tr>
-                    <tr class="stage-r4-row" data-stage="R4" data-region="EU">
-                        <td class="stage-r4-cell col-stage sticky-col-1">R4</td>
-                        <td class="col-region badge-eu sticky-col-2">EU</td>
-                        <td class="col-call sticky-col-3">ERC Advanced</td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="3"><span class="call-bar app" data-bs-toggle="tooltip" title="Applications May-Jul 2026"></span></td>
-                        <td></td><td></td><td></td><td></td><td></td><td></td>
-                        <td colspan="2"><span class="call-bar reso" data-bs-toggle="tooltip" title="Resolution Feb-mar 2027"></span></td>
-                        <td></td><td></td>
-                        <td colspan="4"><span class="call-bar incor" data-bs-toggle="tooltip" title="Incorporation Jun-Sep 2027"></span></td>
-                        <td></td><td></td><td></td>
-                    </tr>
-
                 </tbody>
             </table>
         </div>
@@ -420,17 +111,149 @@
 <!-- Bootstrap 5 JavaScript Bundle with Popper -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- Dynamic Filtering Script -->
+<!-- Dynamic Google Sheets Loader & Filtering Script -->
 <script>
+    // PASTE YOUR GOOGLE SHEETS PUBLISHED CSV URL HERE
+    const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSrt-7SfUm5rSR5dPCY7Ldw_6wqcbCNeK7sXqMRmomWs9dUD-HyiX5sh54GrjNOErM3SiN5YeZXMLk0/pub?gid=1922690653&single=true&output=csv';
+
+    const MONTHS_META = [
+        { label: 'Nov 2025' }, { label: 'Des 2025' },
+        { label: 'Jan 2026' }, { label: 'Feb 2026' }, { label: 'Mar 2026' }, { label: 'Apr 2026' },
+        { label: 'May 2026' }, { label: 'Jun 2026' }, { label: 'Jul 2026' }, { label: 'Aug 2026' },
+        { label: 'Sep 2026' }, { label: 'Oct 2026' }, { label: 'Nov 2026' }, { label: 'Des 2026' },
+        { label: 'Jan 2027' }, { label: 'Feb 2027' }, { label: 'Mar 2027' }, { label: 'Apr 2027' },
+        { label: 'May 2027' }, { label: 'Jun 2027' }, { label: 'Jul 2027' }, { label: 'Aug 2027' },
+        { label: 'Sep 2027' }, { label: 'Oct 2027' }, { label: 'Nov 2027' }, { label: 'Des 2027' }
+    ];
+
+    const BAR_TYPES = {
+        'app':       { cssClass: 'app',           label: 'Applications' },
+        'reso':      { cssClass: 'reso',          label: 'Resolution' },
+        'incor':     { cssClass: 'incor',         label: 'Incorporation' },
+        'app-incor': { cssClass: 'app-incor',     label: 'Applications and Incorporation' },
+        'app-reso':  { cssClass: 'reso app-reso', label: 'Resolution and applications' }
+    };
+
     let currentStage = 'ALL';
     let currentRegion = 'ALL';
 
-    document.addEventListener("DOMContentLoaded", function() {
-        const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
-        tooltipTriggerList.map(function (tooltipTriggerEl) {
-            return new bootstrap.Tooltip(tooltipTriggerEl);
+    document.addEventListener("DOMContentLoaded", loadCalendarData);
+
+    async function loadCalendarData() {
+        const tbody = document.getElementById('calendarBody');
+        try {
+            const response = await fetch(`${SHEET_CSV_URL}&t=${Date.now()}`);
+            if (!response.ok) throw new Error('Network response failed');
+            const csvText = await response.text();
+            
+            const rows = parseCSV(csvText);
+            const dataRows = rows.slice(1).filter(r => r[0] && r[2]); 
+            
+            renderTable(dataRows);
+            initTooltips();
+            applyFilters();
+        } catch (error) {
+            console.error('Error loading Google Sheet:', error);
+            tbody.innerHTML = `<tr><td colspan="29" class="text-center text-danger py-4">Failed to load calendar data. Please check the Google Sheet link.</td></tr>`;
+        }
+    }
+
+    function renderTable(dataRows) {
+        const tbody = document.getElementById('calendarBody');
+        tbody.innerHTML = '';
+
+        dataRows.forEach(cols => {
+            const stage = (cols[0] || '').trim().toUpperCase();
+            const region = (cols[1] || '').trim();
+            const callName = (cols[2] || '').trim();
+            const monthValues = cols.slice(3, 29).map(v => (v || '').trim().toLowerCase());
+
+            const stageLower = stage.toLowerCase();
+            const badgeClass = callName.startsWith('AXA Chairs') ? 'badge-upc' : `badge-${region.toLowerCase()}`;
+
+            const tr = document.createElement('tr');
+            tr.className = `stage-${stageLower}-row`;
+            tr.setAttribute('data-stage', stage);
+            tr.setAttribute('data-region', region);
+
+            let rowHTML = `
+                <td class="stage-${stageLower}-cell col-stage sticky-col-1">${escapeHTML(stage)}</td>
+                <td class="col-region ${badgeClass} sticky-col-2">${escapeHTML(region)}</td>
+                <td class="col-call sticky-col-3">${escapeHTML(callName)}</td>
+            `;
+
+            let i = 0;
+            while (i < 26) {
+                const status = monthValues[i];
+                const config = BAR_TYPES[status];
+
+                if (!config) {
+                    rowHTML += '<td></td>';
+                    i++;
+                } else {
+                    let span = 1;
+                    while (i + span < 26 && monthValues[i + span] === status) {
+                        span++;
+                    }
+
+                    const startLabel = MONTHS_META[i].label;
+                    const endLabel = MONTHS_META[i + span - 1].label;
+                    let tooltipText = '';
+
+                    if (span === 26 && status === 'app') {
+                        tooltipText = 'Applications open throughout the year';
+                    } else if (span === 1) {
+                        tooltipText = `${config.label} ${startLabel}`;
+                    } else {
+                        tooltipText = `${config.label} ${startLabel} - ${endLabel}`;
+                    }
+
+                    const colspanAttr = span > 1 ? ` colspan="${span}"` : '';
+                    rowHTML += `<td${colspanAttr}><span class="call-bar ${config.cssClass}" data-bs-toggle="tooltip" title="${escapeHTML(tooltipText)}"></span></td>`;
+                    i += span;
+                }
+            }
+
+            tr.innerHTML = rowHTML;
+            tbody.appendChild(tr);
         });
-    });
+    }
+
+    function parseCSV(text) {
+        const rows = [];
+        let row = [], cell = '', inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+            const char = text[i], next = text[i + 1];
+            if (char === '"' && inQuotes && next === '"') {
+                cell += '"'; i++;
+            } else if (char === '"') {
+                inQuotes = !inQuotes;
+            } else if (char === ',' && !inQuotes) {
+                row.push(cell); cell = '';
+            } else if ((char === '\r' || char === '\n') && !inQuotes) {
+                if (char === '\r' && next === '\n') i++;
+                row.push(cell); rows.push(row);
+                row = []; cell = '';
+            } else {
+                cell += char;
+            }
+        }
+        if (cell.length > 0 || row.length > 0) {
+            row.push(cell); rows.push(row);
+        }
+        return rows;
+    }
+
+    function escapeHTML(str) {
+        return str.replace(/[&<>'"]/g, tag => ({
+            '&': '&', '<': '<', '>': '>', "'": ''', '"': '"'
+        }[tag]));
+    }
+
+    function initTooltips() {
+        const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        tooltipTriggerList.map(el => new bootstrap.Tooltip(el));
+    }
 
     function filterStage(stage, btnElement) {
         currentStage = stage;
@@ -451,8 +274,10 @@
         rows.forEach(row => {
             const rowStage = row.getAttribute('data-stage');
             const rowRegion = row.getAttribute('data-region');
-            const callName = row.querySelector('.col-call').textContent.toLowerCase();
+            const callCell = row.querySelector('.col-call');
+            if (!callCell) return;
 
+            const callName = callCell.textContent.toLowerCase();
             const stageMatch = (currentStage === 'ALL' || rowStage === currentStage);
             const regionMatch = (currentRegion === 'ALL' || (currentRegion === 'Protocol' ? callName.includes('*') : rowRegion === currentRegion));
             const searchMatch = (query === '' || callName.includes(query));
@@ -461,6 +286,5 @@
         });
     }
 </script>
-
 </body>
 </html>
