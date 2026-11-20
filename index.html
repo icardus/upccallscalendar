@@ -244,9 +244,13 @@
         return rows;
     }
 
-    function escapeHTML(str) {
+  function escapeHTML(str) {
         return str.replace(/[&<>'"]/g, tag => ({
-            '&': '&', '<': '<', '>': '>', "'": ''', '"': '"'
+            '&': '\u0026amp;',
+            '<': '\u0026lt;',
+            '>': '\u0026gt;',
+            "'": '\u0026#39;',
+            '"': '\u0026quot;'
         }[tag]));
     }
 
