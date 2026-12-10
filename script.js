@@ -2,13 +2,13 @@
     const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSrt-7SfUm5rSR5dPCY7Ldw_6wqcbCNeK7sXqMRmomWs9dUD-HyiX5sh54GrjNOErM3SiN5YeZXMLk0/pub?gid=1922690653&single=true&output=csv';
 
     const MONTHS_META = [
-        { label: 'Nov 2025' }, { label: 'Des 2025' },
+        { label: 'Nov 2025' }, { label: 'Dec 2025' },
         { label: 'Jan 2026' }, { label: 'Feb 2026' }, { label: 'Mar 2026' }, { label: 'Apr 2026' },
         { label: 'May 2026' }, { label: 'Jun 2026' }, { label: 'Jul 2026' }, { label: 'Aug 2026' },
-        { label: 'Sep 2026' }, { label: 'Oct 2026' }, { label: 'Nov 2026' }, { label: 'Des 2026' },
+        { label: 'Sep 2026' }, { label: 'Oct 2026' }, { label: 'Nov 2026' }, { label: 'Dec 2026' },
         { label: 'Jan 2027' }, { label: 'Feb 2027' }, { label: 'Mar 2027' }, { label: 'Apr 2027' },
         { label: 'May 2027' }, { label: 'Jun 2027' }, { label: 'Jul 2027' }, { label: 'Aug 2027' },
-        { label: 'Sep 2027' }, { label: 'Oct 2027' }, { label: 'Nov 2027' }, { label: 'Des 2027' }
+        { label: 'Sep 2027' }, { label: 'Oct 2027' }, { label: 'Nov 2027' }, { label: 'Dec 2027' }
     ];
 
     const BAR_TYPES = {
